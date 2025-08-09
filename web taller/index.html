@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Talachera Correcaminos - Vulcanizadora Profesional</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <nav class="navbar">
+            <div class="nav-container">
+                <div class="logo-section">
+                    <div class="logo">
+                        <i class="fas fa-cog spinning"></i>
+                        <i class="fas fa-wrench"></i>
+                    </div>
+                    <div class="company-name">
+                        <h1>TALACHERA CORRECAMINOS</h1>
+                        <span>Vulcanizadora Profesional</span>
+                    </div>
+                </div>
+                <div class="nav-menu">
+                    <a href="#inicio" class="nav-link">Inicio</a>
+                    <a href="#servicios" class="nav-link">Servicios</a>
+                    <a href="#productos" class="nav-link">Productos</a>
+                    <a href="#contacto" class="nav-link">Contacto</a>
+                </div>
+                <div class="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="inicio" class="hero">
+        <div class="hero-background">
+            <div class="gear gear-1"><i class="fas fa-cog"></i></div>
+            <div class="gear gear-2"><i class="fas fa-cog"></i></div>
+            <div class="gear gear-3"><i class="fas fa-cog"></i></div>
+        </div>
+        <div class="hero-content">
+            <h1 class="hero-title">
+                <span class="title-main">EXPERTOS EN</span>
+                <span class="title-highlight">VULCANIZACIÓN</span>
+            </h1>
+            <p class="hero-description">
+                Más de 15 años de experiencia en reparación y mantenimiento de llantas. 
+                Servicio rápido, confiable y de la más alta calidad para todo tipo de vehículos.
+            </p>
+            <div class="hero-features">
+                <div class="feature">
+                    <i class="fas fa-clock"></i>
+                    <span>Servicio Rápido</span>
+                </div>
+                <div class="feature">
+                    <i class="fas fa-shield-alt"></i>
+                    <span>Garantía Total</span>
+                </div>
+                <div class="feature">
+                    <i class="fas fa-tools"></i>
+                    <span>Equipo Profesional</span>
+                </div>
+            </div>
+            <button class="cta-button" onclick="scrollToSection('contacto')">
+                <span>CONTACTANOS AHORA</span>
+                <i class="fas fa-arrow-right"></i>
+            </button>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="servicios" class="services">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">NUESTROS SERVICIOS</h2>
+                <p class="section-subtitle">Soluciones completas para el cuidado de tus llantas</p>
+            </div>
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-tire"></i>
+                    </div>
+                    <h3>Vulcanización de Llantas</h3>
+                    <p>Reparación profesional de pinchaduras y daños en todo tipo de llantas de automóviles, motos y camiones.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-balance-scale"></i>
+                    </div>
+                    <h3>Balanceo y Alineación</h3>
+                    <p>Servicio especializado en balanceo de llantas y alineación para un mejor rendimiento y durabilidad.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-exchange-alt"></i>
+                    </div>
+                    <h3>Cambio de Llantas</h3>
+                    <p>Instalación profesional de llantas nuevas con verificación completa de presión y estado general.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-wrench"></i>
+                    </div>
+                    <h3>Mantenimiento Preventivo</h3>
+                    <p>Revisión completa del estado de tus llantas para prevenir problemas y extender su vida útil.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Products Section -->
+    <section id="productos" class="products">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">PRODUCTOS Y PRECIOS</h2>
+                <p class="section-subtitle">Llantas de alta calidad para todo tipo de vehículos</p>
+            </div>
+            <div class="products-grid">
+                <div class="product-card">
+                    <div class="product-image">
+                        <div class="tire-visual">
+                            <div class="tire-outer"></div>
+                            <div class="tire-inner"></div>
+                            <div class="rim"></div>
+                        </div>
+                        <div class="product-badge">POPULAR</div>
+                    </div>
+                    <div class="product-info">
+                        <h3>Llantas para Auto</h3>
+                        <p class="product-description">Llantas de alta calidad para automóviles, disponibles en diferentes medidas y marcas reconocidas.</p>
+                        <div class="product-features">
+                            <span><i class="fas fa-check"></i> Garantía 2 años</span>
+                            <span><i class="fas fa-check"></i> Instalación incluida</span>
+                            <span><i class="fas fa-check"></i> Balanceo gratis</span>
+                        </div>
+                        <div class="product-price">
+                            <span class="price-from">Desde</span>
+                            <span class="price-amount">$1,200</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image">
+                        <div class="tire-visual motorcycle">
+                            <div class="tire-outer"></div>
+                            <div class="tire-inner"></div>
+                            <div class="rim"></div>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3>Llantas para Moto</h3>
+                        <p class="product-description">Llantas especializadas para motocicletas, con excelente agarre y resistencia al desgaste.</p>
+                        <div class="product-features">
+                            <span><i class="fas fa-check"></i> Garantía 1 año</span>
+                            <span><i class="fas fa-check"></i> Instalación incluida</span>
+                            <span><i class="fas fa-check"></i> Revisión gratis</span>
+                        </div>
+                        <div class="product-price">
+                            <span class="price-from">Desde</span>
+                            <span class="price-amount">$450</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image">
+                        <div class="tire-visual truck">
+                            <div class="tire-outer"></div>
+                            <div class="tire-inner"></div>
+                            <div class="rim"></div>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3>Llantas para Camión</h3>
+                        <p class="product-description">Llantas resistentes para camiones y vehículos pesados, diseñadas para soportar cargas extremas.</p>
+                        <div class="product-features">
+                            <span><i class="fas fa-check"></i> Garantía 3 años</span>
+                            <span><i class="fas fa-check"></i> Instalación profesional</span>
+                            <span><i class="fas fa-check"></i> Soporte 24/7</span>
+                        </div>
+                        <div class="product-price">
+                            <span class="price-from">Desde</span>
+                            <span class="price-amount">$2,800</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image">
+                        <div class="service-visual">
+                            <i class="fas fa-tools"></i>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3>Reparación de Llantas</h3>
+                        <p class="product-description">Servicio de vulcanización y reparación para todo tipo de daños en llantas.</p>
+                        <div class="product-features">
+                            <span><i class="fas fa-check"></i> Servicio rápido</span>
+                            <span><i class="fas fa-check"></i> Garantía en reparación</span>
+                            <span><i class="fas fa-check"></i> Materiales de calidad</span>
+                        </div>
+                        <div class="product-price">
+                            <span class="price-from">Desde</span>
+                            <span class="price-amount">$80</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contacto" class="contact">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">CONTÁCTANOS</h2>
+                <p class="section-subtitle">Estamos aquí para ayudarte con todas tus necesidades</p>
+            </div>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <div class="contact-card">
+                        <div class="contact-icon">
+                            <i class="fas fa-phone"></i>
+                        </div>
+                        <h3>Teléfono</h3>
+                        <p>Llámanos directamente</p>
+                        <a href="tel:+525512345678" class="contact-link">
+                            <strong>+52 55 1234-5678</strong>
+                        </a>
+                    </div>
+                    
+                    <div class="contact-card">
+                        <div class="contact-icon">
+                            <i class="fas fa-map-marker-alt"></i>
+                        </div>
+                        <h3>Ubicación</h3>
+                        <p>Visítanos en nuestro taller</p>
+                        <button class="maps-button" onclick="openMaps()">
+                            <i class="fas fa-map"></i>
+                            Ver en Google Maps
+                        </button>
+                    </div>
+                    
+                    <div class="contact-card">
+                        <div class="contact-icon">
+                            <i class="fas fa-clock"></i>
+                        </div>
+                        <h3>Horarios</h3>
+                        <p>Lunes a Sábado</p>
+                        <strong>8:00 AM - 7:00 PM</strong>
+                    </div>
+                </div>
+                
+                <div class="contact-form-section">
+                    <div class="form-container">
+                        <h3>Envíanos un mensaje</h3>
+                        <div class="contact-form">
+                            <div class="form-group">
+                                <input type="text" id="nombre" placeholder="Tu nombre" required>
+                                <label for="nombre">Nombre</label>
+                            </div>
+                            <div class="form-group">
+                                <input type="tel" id="telefono" placeholder="Tu teléfono" required>
+                                <label for="telefono">Teléfono</label>
+                            </div>
+                            <div class="form-group">
+                                <textarea id="mensaje" placeholder="Tu mensaje" required></textarea>
+                                <label for="mensaje">Mensaje</label>
+                            </div>
+                            <button type="submit" class="submit-button" onclick="sendMessage()">
+                                <span>Enviar Mensaje</span>
+                                <i class="fas fa-paper-plane"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <div class="footer-logo">
+                        <div class="logo">
+                            <i class="fas fa-cog spinning"></i>
+                            <i class="fas fa-wrench"></i>
+                        </div>
+                        <h3>TALACHERA CORRECAMINOS</h3>
+                    </div>
+                    <p>Tu taller de confianza para el cuidado profesional de tus llantas.</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Servicios</h4>
+                    <ul>
+                        <li>Vulcanización</li>
+                        <li>Balanceo</li>
+                        <li>Alineación</li>
+                        <li>Cambio de llantas</li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Contacto</h4>
+                    <ul>
+                        <li><i class="fas fa-phone"></i> +52 55 1234-5678</li>
+                        <li><i class="fas fa-map-marker-alt"></i> Atlacomulco, México</li>
+                        <li><i class="fas fa-clock"></i> Lun - Sáb: 8AM - 7PM</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Talachera Correcaminos. Todos los derechos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
